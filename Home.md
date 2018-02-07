@@ -1,0 +1,1 @@
+Clear Engine is a 3D engine made in Java by Untitled Studios. The purpose is to make a customizable, moddable, render engine that allows the user to create and interact with custom 3D environments. It is intended to be used to make unique, optimized video games.
